@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbox Lab</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <main>
+        <header>
+            <h1>Flexbox Lab</h1>
+        </header>
+
+        <!-- Two equally sized columns -->
+        <section>
+            <h2>Two equally sized columns</h2>
+            <p>The space between the columns, and between the columns and the outer box, is 10px.</p>
+
+            <div class="container gap-10">
+                <div class="box"></div>
+                <div class="box"></div>
+            </div>
+        </section>
+    
+        <!-- Three equally sized columns -->
+        <section>
+            <h2>Three equally sized columns</h2>
+            <p>The space between the columns, and between the columns and the outer box, is 15px.</p>
+
+            <div class="container gap-15">
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+            </div>
+        </section>
+
+        <!-- Three unequal columns -->
+        <section>
+            <h2>Three unequal columns</h2>
+            <p>The first column is exactly double the width of the other two.</p>
+            <p>The space between columns, and between the columns and the outer box, is 12px.</p>
+            <p>Each inner box has a 2px border.</p>
+
+            <div class="container gap-12">
+                <div class="box double border"></div>
+                <div class="box border"></div>
+                <div class="box border"></div>
+            </div>
+        </section>
+
+        <!-- Four equally sized columns and footer -->
+        <section>
+            <h2>Four equally sized columns and a footer</h2>
+            <p>The space between columns, and between the columns and the outer box, is 12px.</p>
+            <p>Each inner box has a 2px border.</p>
+
+            <div class="container gap-12 column-layout">
+                <div class="row">
+                    <div class="box border"></div>
+                    <div class="box border"></div>
+                    <div class="box border"></div>
+                    <div class="box border"></div>
+                </div>
+                <div class="footer"></div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

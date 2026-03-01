@@ -1,0 +1,53 @@
+.container {
+    background-color: powderblue;
+    margin: 15px;
+    display: flex;
+}
+
+.box {
+    height: 50px;
+    background-color: grey;
+    flex: 1;
+}
+
+.gap-10 {
+    gap: 10px;
+    padding: 10px;
+}
+
+.gap-15 {
+    gap: 15px;
+    padding: 15px;
+}
+
+.gap-12 {
+    gap: 12px;
+    padding: 12px;
+}
+
+.double {
+    flex: 2;
+}
+
+.border {
+    border: 2px solid black;
+}
+
+.column-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.footer {
+    gap: 12px;
+    height: 50px;
+    border: 2px solid black;
+    background-color: grey;
+}
